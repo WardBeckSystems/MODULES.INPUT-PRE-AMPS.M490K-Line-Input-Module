@@ -42,7 +42,7 @@
   }
  ],
  "sources": [
-  "Engineering/RTO-144/M490K/M490K.rto144.json",
+  "WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490K-Line-Input-Module/PINOUTS/M490K.rto144.json",
   "Modules/INPUT-PRE-AMPS/M490K/MANUALS/1983 - M490K - Line Input Module.pdf",
   "Modules/INPUT-PRE-AMPS/M490K/MANUALS/1983 - M490K - P006 - 2-2.jpg",
   "Modules/INPUT-PRE-AMPS/M490K/MANUALS/1983 - M490K - P007 - 2-3.jpg",
@@ -171,6 +171,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/RTO-144/M490K/M490K.rto144.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/INPUT-PRE-AMPS/MODULES.INPUT-PRE-AMPS.M490K-Line-Input-Module/PINOUTS/M490K.rto144.json"
  }
 }
