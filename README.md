@@ -15,6 +15,8 @@ Ward-Beck Systems M490K, 1983|16. Wiki page: [M490K on WBSps.ca](https://wardbec
 
 **On the WBSps forum (2006|39 - 2014|47):** [1 topic](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [13 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1983 - M490K - Line Input Module (2).pdf](MANUALS/1983%20-%20M490K%20-%20Line%20Input%20Module%20(2).pdf) page 3 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
